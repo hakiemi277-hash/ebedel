@@ -1,6 +1,7 @@
 package com.ebedel.app;
 
 import android.Manifest;
+import android.app.Activity;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.net.Uri;
@@ -11,15 +12,10 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.Toast;
 
-import androidx.activity.ComponentActivity;
-import androidx.core.app.ActivityCompat;
-import androidx.core.content.ContextCompat;
-
-public class MainActivity extends ComponentActivity {
+public class MainActivity extends Activity {
     private static final int CALL_PERMISSION_REQUEST = 4102;
     private WebView webView;
     private Uri pendingUssdUri;
-
     private static final String WEBSITE = "https://ebedel-api.cabdihakiimjaamac112.workers.dev/";
 
     @Override
@@ -59,7 +55,6 @@ public class MainActivity extends ComponentActivity {
                 return false;
             }
         });
-
         webView.loadUrl(WEBSITE);
     }
 
@@ -70,11 +65,8 @@ public class MainActivity extends ComponentActivity {
             return;
         }
         pendingUssdUri = uri;
-        if (ContextCompat.checkSelfPermission(this, Manifest.permission.CALL_PHONE)
-                != PackageManager.PERMISSION_GRANTED) {
-            ActivityCompat.requestPermissions(this,
-                    new String[]{Manifest.permission.CALL_PHONE},
-                    CALL_PERMISSION_REQUEST);
+        if (checkSelfPermission(Manifest.permission.CALL_PHONE) != PackageManager.PERMISSION_GRANTED) {
+            requestPermissions(new String[]{Manifest.permission.CALL_PHONE}, CALL_PERMISSION_REQUEST);
             return;
         }
         placeUssdCall(uri);
@@ -82,16 +74,15 @@ public class MainActivity extends ComponentActivity {
 
     private void placeUssdCall(Uri uri) {
         try {
-            Intent intent = new Intent(Intent.ACTION_CALL, uri);
-            startActivity(intent);
+            startActivity(new Intent(Intent.ACTION_CALL, uri));
         } catch (SecurityException | android.content.ActivityNotFoundException error) {
             Toast.makeText(this,
-                    "USSD si toos ah looma furi karin. Hubi oggolaanshaha telefoonka iyo SIM-ka.",
+                    "USSD si toos ah looma furi karin. Waxaa la isku dayayaa Dialer-ka.",
                     Toast.LENGTH_LONG).show();
             try {
                 startActivity(new Intent(Intent.ACTION_DIAL, uri));
             } catch (Exception ignored) {
-                // No compatible dialer is available.
+                Toast.makeText(this, "Telefoonku ma furi karo USSD code-kan.", Toast.LENGTH_LONG).show();
             }
         }
     }
