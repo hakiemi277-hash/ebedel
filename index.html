@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="so"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#850000"><title>eBedel</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><a class="brand" href="/">eBedel</a><span>Wareejinta lacagaha mobile-ka</span></header>
+<main>
+<section class="hero"><p class="eyebrow">ADEEGGA eBEDEL</p><h1>Lacagtaada si fudud ugu wareeji adeeg kale.</h1><p>Codso wareejin Telesom iyo Somtel dhexdooda. Lacagta waxaa gacanta ku dira maamulka marka codsiga la xaqiijiyo.</p></section>
+<section id="authPanel" class="panel auth"><div class="tabs"><button id="loginTab" class="tab active" type="button">Soo gal</button><button id="registerTab" class="tab" type="button">Isdiiwaangeli</button></div>
+<form id="authForm"><h2 id="authTitle">Ku soo dhowow eBedel</h2><label id="nameField" class="hidden">Magacaaga<input name="name" autocomplete="name" placeholder="Magaca oo buuxa"></label><label>Lambarka telefoonka<input name="phone" required autocomplete="tel" inputmode="tel" placeholder="Tusaale 63xxxxxxx"></label><label>PIN-kaaga (6 lambar)<input name="pin" required type="password" inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" autocomplete="current-password" placeholder="••••••"></label><button id="authSubmit" type="submit">Soo gal</button><p id="authMessage" role="status"></p><p class="hint">PIN-kaaga cidna ha la wadaagin. eBedel kuma weydiinayo OTP ama lacag SMS ah.</p></form></section>
+<section id="customerPanel" class="hidden">
+<div class="welcome"><div><small>Ku soo dhowow</small><h2 id="customerName"></h2></div><button id="logoutBtn" class="secondary" type="button">Ka bax</button></div>
+<section class="panel"><h2>Samee codsi wareejin</h2><form id="requestForm"><div class="grid">
+<label>Lacagta aad ka soo dirayso<select name="from_provider"><option>Telesom</option><option>Somtel</option></select></label><label>Adeegga aad ku helayso<select name="to_provider"><option>Somtel</option><option>Telesom</option></select></label>
+<label>Nooca lacagta<select name="currency"><option value="USD">Dollar (USD)</option><option value="SLSH">Shilin Somaliland (SLSH)</option></select></label><label>Qadarka<input name="amount" type="number" min="1" step="any" required placeholder="Tusaale 50"></label>
+<label>Lambarka aad ka soo dirayso<input name="sender_number" required inputmode="tel" placeholder="Lambarkaaga"></label><label>Lambarka qaataha<input name="receiver_number" required inputmode="tel" placeholder="Lambarka qofka helaya"></label></div>
+<div class="calculation"><div><small>Komishanka (2%)</small><strong id="fee">0.00</strong></div><div><small>Qaatahu helayo (98%)</small><strong id="net">0.00</strong></div></div><p class="hint">eBedel si toos ah lacag uma wareejiyo. Maamulka ayaa codsiga xaqiijinaya, kadibna gacanta ku diraya.</p><button id="requestSubmit" type="submit">Gudbi codsiga</button><p id="requestMessage" role="status"></p></form></section>
+<section class="panel"><h2>Codsiyadayda</h2><button id="refreshBtn" class="secondary" type="button">Cusboonaysii</button><div id="myRequests"></div></section></section>
+<section class="panel admin"><h2>Maamulka eBedel</h2><p class="hint">Qaybtan waxaa isticmaala maamulka oo keliya.</p><form id="adminLogin" class="inline"><input name="token" type="password" required placeholder="Admin API token"><button class="secondary">Gal</button></form><div id="adminArea"></div></section>
+</main><footer>© eBedel</footer><script src="app.js"></script></body></html>
