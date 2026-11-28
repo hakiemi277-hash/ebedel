@@ -4,4 +4,4 @@ compatibility_date = "2026-11-28"
 [[d1_databases]]
 binding = "DB"
 database_name = "ebedel-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "9a52c130-4e14-43ad-ab1d-329a6eed9605"
