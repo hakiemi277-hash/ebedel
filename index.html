@@ -10,11 +10,18 @@
 <aside class="side-nav"><a class="side-brand" href="/">eBedel</a><button class="side-link active" data-customer-tab="home">⌂ <span>Guudmarka</span></button><button class="side-link" data-customer-tab="transfer">↗ <span>Wareejin cusub</span></button><button class="side-link" data-customer-tab="transactions">▤ <span>Dalabyadayda</span></button><button class="side-link" data-customer-tab="prepaid">＋ <span>Prepaid</span></button><a class="side-link" href="/">← <span>Bogga hore</span></a><button id="logoutBtn" class="side-link logout-link">⇥ <span>Ka bax</span></button></aside>
 <div class="dashboard-main"><div class="dash-top"><div><small>KU SOO DHAWOW</small><h1 id="customerName"></h1><p>Maamul wareejintaada lacagaha si fudud.</p></div><div class="profile-chip"><span class="avatar">e</span><span>Macmiil</span></div></div>
 <section id="customerHome" class="customer-tab-content">
-<div class="balance-banner"><div><small>eBEDEL EXCHANGE</small><h2>Wareeji lacagtaada si fudud</h2><p>Telesom ↔ Somtel · Komishan cad oo 2% ah</p></div><div class="balance-icon">⇄</div></div>
-<div class="metric-grid"><div class="metric-card"><small>Wadarta dalabyadayda</small><strong id="customerTotal">0</strong><span>Codsiyada oo dhan</span></div><div class="metric-card"><small>La dhammeeyay</small><strong id="customerCompleted">0</strong><span>Wareejin guulaysatay</span></div><div class="metric-card"><small>Kuwa taagan</small><strong id="customerPending">0</strong><span>Maamulka ayaa eegaya</span></div></div>
-<div class="section-heading"><div><h2>Adeegyada eBedel</h2><p>Dooro adeegga aad u baahan tahay.</p></div></div>
-<div class="service-grid"><button class="service-card" data-open-transfer><span class="service-icon">⇄</span><b>Telesom → Somtel</b><small>U wareeji lacagtaada</small></button><button class="service-card" data-open-transfer><span class="service-icon">⇆</span><b>Somtel → Telesom</b><small>U wareeji lacagtaada</small></button><button class="service-card" data-open-prepaid><span class="service-icon">＋</span><b>PREPAID</b><small>Ku shubo airtime Telesom ama Somtel</small></button></div>
-<div class="section-heading"><div><h2>Dalabyadii ugu dambeeyay</h2><p>La soco xaaladda codsiyadaada.</p></div><button class="text-button" data-customer-tab="transactions">Dhammaan</button></div><div id="customerRecent" class="transaction-list"></div>
+<div class="customer-landing">
+  <div id="customerBrandLogo" class="customer-brand-logo"></div>
+  <div class="customer-service-tiles">
+    <div class="customer-tile customer-transfer-tile">
+      <button type="button" class="customer-tile-action" data-open-transfer><span class="tile-icon">⇄</span><span><b>Telesom → Somtel</b><small>U wareeji lacagtaada</small></span></button>
+      <button type="button" class="customer-tile-action" data-open-transfer><span class="tile-icon">←</span><span><b>Somtel → Telesom</b><small>U wareeji lacagtaada</small></span></button>
+    </div>
+    <button type="button" class="customer-tile customer-prepaid-tile" data-open-prepaid>
+      <span class="tile-icon tile-plus">＋</span><span><b>PREPAID</b><small>Ku shubo airtime Telesom</small></span>
+    </button>
+  </div>
+</div>
 </section>
 <section id="customerTransfer" class="customer-tab-content hidden"><div class="section-heading"><div><h2>Samee wareejin cusub</h2><p>Buuxi xogta lacagta aad dirayso iyo qofka helaya.</p></div></div>
 <section class="panel transfer-panel"><form id="requestForm"><div class="grid">
