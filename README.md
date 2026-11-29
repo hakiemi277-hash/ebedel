@@ -3,9 +3,9 @@
 Somali-first customer portal for requesting Telesom ↔ Somtel mobile-money transfers.
 
 ## Customer login
-- Register with name, phone number and a six-digit PIN.
-- Login with phone and PIN. No SMS OTP is sent and no SMS fee is incurred.
-- PINs are salted and hashed using PBKDF2-SHA-256 (150,000 iterations); they are never stored as plain text.
+- Register with full name, Telesom number (063) and Somtel number (065).
+- Login with the same two registered numbers. No SMS OTP or PIN is currently used.
+- Each phone number is unique across customer accounts; repeat registrations are rejected.
 - Login sessions are signed by the Worker and expire after seven days.
 
 ## Transfer rules
