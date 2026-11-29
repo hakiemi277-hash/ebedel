@@ -119,3 +119,22 @@ body{background:#f4f8f6;color:var(--ink)}header{background:#fff;color:var(--ink)
 .admin-route .admin-dashboard-header .customer-cloud-icon small{font-size:12px}
 .admin-route .admin-dashboard-header .brand-logo{margin:8px auto 14px;max-width:430px}
 @media(max-width:600px){.admin-route .admin-dashboard-header .customer-service-switcher{gap:10px}.admin-route .admin-dashboard-header .customer-switch-card b{font-size:11px}}
+
+/* SahalPay Exchange brand palette */
+:root{--brand-blue:#183E80;--brand-orange:#FF9A03}
+body,body.home-route,body.customer-route,body.admin-route{background:var(--brand-blue)!important}
+header,.home-route header{background:var(--brand-blue)!important}
+.home-route #homePanel{background:linear-gradient(135deg,#fff,#f3f6fc)}
+.customer-route{background:var(--brand-blue)!important}
+.admin-route{background:var(--brand-blue)!important}
+footer{background:var(--brand-orange)!important;color:#172b22!important}
+button,.landing-primary,.somtel-shop form button,.commission-settings button{background:var(--brand-orange)!important;color:#172b22!important}
+header nav a:hover,.side-link.active,.side-link:hover{background:#e8eef9;color:var(--brand-blue)}
+.home-panel .brand-logo{background:var(--brand-blue);border-radius:16px;padding:12px 18px!important}
+.sahalpay-logo-mark{width:100%;min-height:120px;display:flex;align-items:center;justify-content:center;gap:10px;color:#fff;position:relative;line-height:1}
+.sahalpay-logo-mark strong{font-family:Georgia,serif;font-size:clamp(38px,8vw,76px);font-weight:800;letter-spacing:-2px}
+.sahalpay-logo-mark small{position:absolute;right:5%;bottom:0;background:#ffdf00;color:#111;border-radius:22px;padding:5px 15px;font-size:clamp(15px,3vw,25px);font-weight:400}
+.sahalpay-wallet{font-size:clamp(42px,8vw,75px);font-weight:900;transform:rotate(-8deg)}
+.customer-route .customer-brand-logo .brand-logo,.admin-route .admin-dashboard-header .brand-logo{max-width:500px}
+.customer-route .customer-brand-logo .sahalpay-logo-mark,.admin-route .admin-dashboard-header .sahalpay-logo-mark{min-height:145px}
+@media(max-width:600px){.sahalpay-logo-mark{min-height:100px}.customer-route .customer-brand-logo .sahalpay-logo-mark,.admin-route .admin-dashboard-header .sahalpay-logo-mark{min-height:115px}}
