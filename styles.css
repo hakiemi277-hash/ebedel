@@ -30,7 +30,7 @@ body{background:#f4f8f6;color:var(--ink)}header{background:#fff;color:var(--ink)
 .customer-route .dashboard-shell{display:block;max-width:100%;margin:0 auto}
 .customer-route .side-nav,.customer-route .dash-top{display:none!important}
 .customer-route .dashboard-main{width:100%;min-height:100vh}
-.customer-route #customerHome{display:block!important}
+.customer-route #customerHome:not(.hidden){display:block}
 .customer-route .customer-landing{width:100%;max-width:760px;margin:0 auto;padding:0 0 30px}
 .customer-route .customer-brand-logo{display:flex;justify-content:center;align-items:center;width:100%;margin:0 auto 12px;padding:0}
 .customer-route .customer-brand-logo .brand-logo{width:min(100%,500px);margin:0 auto 4px;padding:0}
