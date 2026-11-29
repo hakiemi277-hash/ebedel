@@ -24,3 +24,9 @@ Somali-first customer portal for requesting Telesom ↔ Somtel mobile-money tran
 
 ## Before public launch
 Configure HTTPS, rate-limit login attempts at the edge, add a secure admin session instead of a shared token, test database migrations and backup/restore, and review privacy/legal requirements. Never ask customers to share their PIN with staff.
+
+## PREPAID
+- Customers can request Telesom or Somtel airtime for a valid network number.
+- Payment can be initiated from the customer's registered Telesom or Somtel number using the configured eBedel collection number and USSD code.
+- Prepaid orders are stored separately from money-transfer requests and are visible in the admin dashboard with statuses: received, verified, completed, rejected.
+- Airtime fulfillment is manual after payment verification. No automatic airtime gateway is connected.
