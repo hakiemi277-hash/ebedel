@@ -8,21 +8,18 @@
 <form id="authForm"><h2 id="authTitle">Ku soo dhowow eBedel</h2><label id="nameField" class="hidden">Magacaaga oo saddexan<input name="name" autocomplete="name" placeholder="Magaca koowaad, dhexe iyo dambe"></label><label>Telesom (063)<input name="telesom_phone" required autocomplete="tel" inputmode="numeric" placeholder="063xxxxxxx" pattern="063[0-9]{7}" maxlength="10"></label><label>Somtel (065)<input name="somtel_phone" required autocomplete="tel" inputmode="numeric" placeholder="065xxxxxxx" pattern="065[0-9]{7}" maxlength="10"></label><button id="authSubmit" type="submit">Soo gal</button><p id="authMessage" role="status"></p><p class="hint">Ma jiro PIN ama OTP. Soo gal adigoo isticmaalaya labada lambar ee aad diiwaangelisay.</p></form></section>
 <section id="customerPanel" class="hidden dashboard-shell">
 <aside class="side-nav"><a class="side-brand" href="/">eBedel</a><button class="side-link active" data-customer-tab="home">⌂ <span>Guudmarka</span></button><button class="side-link" data-customer-tab="transfer">↗ <span>Wareejin cusub</span></button><button class="side-link" data-customer-tab="transactions">▤ <span>Dalabyadayda</span></button><button class="side-link" data-customer-tab="prepaid">＋ <span>Prepaid</span></button><a class="side-link" href="/">← <span>Bogga hore</span></a><button id="logoutBtn" class="side-link logout-link">⇥ <span>Ka bax</span></button></aside>
-<div class="dashboard-main"><div class="dash-top"><div><small>KU SOO DHAWOW</small><h1 id="customerName"></h1><p>Maamul wareejintaada lacagaha si fudud.</p></div><div class="profile-chip"><span class="avatar">e</span><span>Macmiil</span></div></div>
-<section id="customerHome" class="customer-tab-content">
-<div class="customer-landing">
-  <div id="customerBrandLogo" class="customer-brand-logo"></div>
-  <div class="customer-service-tiles">
-    <div class="customer-tile customer-transfer-tile">
-      <button type="button" class="customer-tile-action" data-open-transfer><span class="tile-icon">⇄</span><span><b>Telesom → Somtel</b><small>U wareeji lacagtaada</small></span></button>
-      <button type="button" class="customer-tile-action" data-open-transfer><span class="tile-icon">←</span><span><b>Somtel → Telesom</b><small>U wareeji lacagtaada</small></span></button>
+<div class="dashboard-main"><div class="customer-global-header">
+  <div class="customer-service-switcher">
+    <div class="customer-switch-card customer-switch-transfer">
+      <button type="button" data-open-transfer><span class="customer-switch-icon">⇄</span><span><b>Telesom → Somtel</b><b>Somtel → Telesom</b></span></button>
     </div>
-    <button type="button" class="customer-tile customer-prepaid-tile" data-open-prepaid>
-      <span class="tile-icon tile-plus">＋</span><span><b>PREPAID</b><small>Ku shubo airtime Telesom</small></span>
+    <button type="button" class="customer-switch-card customer-switch-prepaid" data-open-prepaid>
+      <span class="customer-cloud-icon">☁<small>↕</small></span><span><b>Somtel 5G</b><small>PREPAID</small></span>
     </button>
   </div>
-</div>
-</section>
+  <div id="customerBrandLogo" class="customer-brand-logo"></div>
+</div><div class="dash-top"><div><small>KU SOO DHAWOW</small><h1 id="customerName"></h1><p>Maamul wareejintaada lacagaha si fudud.</p></div><div class="profile-chip"><span class="avatar">e</span><span>Macmiil</span></div></div>
+<section id="customerHome" class="customer-tab-content"><div class="customer-home-welcome"><h2>Ku soo dhawoow eBedel</h2><p>Dooro adeegga aad rabto adigoo isticmaalaya labada kaar ee kore.</p></div></section>
 <section id="customerTransfer" class="customer-tab-content hidden"><button type="button" class="customer-back" data-customer-tab="home">← Dashboard-ka</button><div class="section-heading"><div><h2>Samee wareejin cusub</h2><p>Buuxi xogta lacagta aad dirayso iyo qofka helaya.</p></div></div>
 <section class="panel transfer-panel"><form id="requestForm"><div class="grid">
 <label>Lacagta aad ka soo dirayso<select name="from_provider"><option>Telesom</option><option>Somtel</option></select></label><label>Adeegga aad ku helayso<select name="to_provider"><option>Somtel</option><option>Telesom</option></select></label>
